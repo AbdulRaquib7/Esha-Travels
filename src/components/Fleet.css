@@ -1,0 +1,147 @@
+.fleet {
+  background: linear-gradient(135deg, var(--light-gray) 0%, #ffffff 100%);
+}
+
+.fleet-subtitle {
+  text-align: center;
+  font-size: 1.2rem;
+  color: var(--text-gray);
+  margin-bottom: 50px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.fleet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.fleet-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.fleet-card:hover {
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.fleet-image-container {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  background: var(--light-gray);
+}
+
+.fleet-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.fleet-card:hover .fleet-image {
+  transform: scale(1.1);
+}
+
+.fleet-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(255, 107, 53, 0.85), rgba(30, 58, 138, 0.85), rgba(245, 158, 11, 0.85));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.fleet-card:hover .fleet-overlay {
+  opacity: 1;
+}
+
+.fleet-icon {
+  font-size: 4rem;
+  color: white;
+  animation: pulse 2s infinite;
+}
+
+.fleet-info {
+  padding: 25px;
+}
+
+.fleet-info h3 {
+  font-size: 1.5rem;
+  color: var(--primary-blue);
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.fleet-features {
+  list-style: none;
+  padding: 0;
+}
+
+.fleet-features li {
+  padding: 8px 0;
+  color: var(--text-gray);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.feature-check {
+  color: var(--primary-orange);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 968px) {
+  .fleet-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .fleet-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .fleet-image-container {
+    height: 220px;
+  }
+
+  .fleet-subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .fleet-image-container {
+    height: 200px;
+  }
+
+  .fleet-info {
+    padding: 20px;
+  }
+
+  .fleet-info h3 {
+    font-size: 1.3rem;
+  }
+
+  .fleet-subtitle {
+    font-size: 1rem;
+    padding: 0 10px;
+  }
+}
