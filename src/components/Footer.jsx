@@ -11,8 +11,8 @@ import {
 import './Footer.css'
 
 const Footer = () => {
-  const whatsappLink = `https://wa.me/919952843706`
-  const phoneLink = `tel:+919952843706`
+  const whatsappLink = `https://wa.me/919952843705`
+  const phoneLink = `tel:+919952843705`
   const mapLink = `https://www.google.com/maps/search/?api=1&query=New+bus+stand,+NO.+48,+John+Selvaraj+Nagar+Rd,+John+Selvaraj+Nagar,+Kumbakonam,+Tamil+Nadu+612001`
 
   const currentYear = new Date().getFullYear()
@@ -66,7 +66,7 @@ const Footer = () => {
             <ul>
               <li>
                 <a href={phoneLink}>
-                  <FaPhone className="rotate-phone" /> 9952843706
+                  <FaPhone className="rotate-phone" /> 9952843705
                 </a>
               </li>
               <li>

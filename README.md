@@ -73,7 +73,7 @@ esha-travels/
 - **Name:** ESHA TRAVELS
 - **Owner:** AS SYED IBRAHIM
 - **Location:** New bus stand, NO. 48, John Selvaraj Nagar Rd, John Selvaraj Nagar, Kumbakonam, Tamil Nadu 612001
-- **Contact:** 9952843706 (Primary - WhatsApp enabled)
+- **Contact:** 9952843705 (Primary - WhatsApp enabled)
 - **Alternate:** 8610651527
 
 ## Technologies Used

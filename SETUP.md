@@ -56,4 +56,4 @@ The production files will be in the `dist` folder.
 
 ## Need Help?
 
-All contact information is displayed on the website. The primary contact number (9952843706) is linked to WhatsApp for easy communication.
+All contact information is displayed on the website. The primary contact number (9952843705) is linked to WhatsApp for easy communication.

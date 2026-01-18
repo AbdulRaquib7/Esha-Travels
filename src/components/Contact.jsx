@@ -4,8 +4,8 @@ import { FaPhone, FaWhatsapp, FaMapMarkerAlt } from 'react-icons/fa'
 import './Contact.css'
 
 const Contact = () => {
-  const whatsappLink = `https://wa.me/919952843706`
-  const phoneLink = `tel:+919952843706`
+  const whatsappLink = `https://wa.me/919952843705`
+  const phoneLink = `tel:+919952843705`
   const altPhoneLink = `tel:+918610651527`
   const mapLink = `https://www.google.com/maps/search/?api=1&query=New+bus+stand,+NO.+48,+John+Selvaraj+Nagar+Rd,+John+Selvaraj+Nagar,+Kumbakonam,+Tamil+Nadu+612001`
 
@@ -13,7 +13,7 @@ const Contact = () => {
     {
       icon: <FaPhone />,
       title: 'Primary Contact',
-      value: '9952843706',
+      value: '9952843705',
       link: phoneLink,
       color: 'var(--primary-blue)',
       rotate: true
@@ -21,7 +21,7 @@ const Contact = () => {
     {
       icon: <FaWhatsapp />,
       title: 'WhatsApp',
-      value: '9952843706',
+      value: '9952843705',
       link: whatsappLink,
       color: '#25D366',
       isExternal: true

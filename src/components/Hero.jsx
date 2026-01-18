@@ -4,7 +4,7 @@ import { FaPhone, FaMapMarkerAlt, FaArrowDown } from 'react-icons/fa'
 import './Hero.css'
 
 const Hero = () => {
-  const whatsappLink = `https://wa.me/919952843706`
+  const whatsappLink = `https://wa.me/919952843705`
   const mapLink = `https://www.google.com/maps/search/?api=1&query=New+bus+stand,+NO.+48,+John+Selvaraj+Nagar+Rd,+John+Selvaraj+Nagar,+Kumbakonam,+Tamil+Nadu+612001`
 
   return (

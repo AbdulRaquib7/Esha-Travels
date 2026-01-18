@@ -6,39 +6,39 @@ import './Fleet.css'
 const Fleet = () => {
   const vehicles = [
     {
-      name: 'Compact Car',
+      name: 'Shift Desire',
       image: '/car1.png.jpeg',
       features: ['4 Seater', 'AC', 'Music System', 'Economical'],
       icon: <FaCar />
     },
     {
-      name: 'Chevrolet Tavera Neo 3',
+      name: 'Shift celerio',
       image: '/car2.png.jpeg',
       features: ['4 Seater', 'AC', 'Spacious', 'Comfortable'],
       icon: <FaUsers />
     },
     {
-      name: 'Hindustan Ambassador',
+      name: 'Tata Bolt XMS',
       image: '/car3.png.jpeg',
       features: ['4 Seater', 'Classic', 'AC', 'Reliable'],
       icon: <FaCar />
     },
     {
-      name: 'Traveller Van (White)',
+      name: 'Traveller Van ',
       image: '/car4.png.jpeg',
-      features: ['7-9 Seater', 'AC', 'Well Maintained', 'Comfortable'],
+      features: ['7-10 Seater', 'AC', 'Well Maintained', 'Comfortable'],
       icon: <FaCar />
     },
     {
-      name: 'Creta (White)',
+      name: 'XYLO',
       image: '/car5.png.jpeg',
       features: ['4 Seater', 'AC', 'Well Maintained', 'Comfortable'],
       icon: <FaCar />
     },
     {
-      name: 'Hyundai XUV (White)',
+      name: 'ZEST',
       image: '/car6.png.jpeg',
-      features: ['4 Seater', 'AC', 'Well Maintained', 'Comfortable'],
+      features: ['7 Seater', 'AC', 'Well Maintained', 'Comfortable'],
       icon: <FaCar />
     }
   ]

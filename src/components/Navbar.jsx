@@ -23,7 +23,7 @@ const Navbar = () => {
     }
   }
 
-  const whatsappLink = `https://wa.me/919952843706`
+  const whatsappLink = `https://wa.me/919952843705`
 
   return (
     <motion.nav
